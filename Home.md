@@ -20,7 +20,7 @@
 [ファイル容量・・・5.81 MB (6,097,276 バイト)]  
 
 ## コマンドリスト
-[こちらをクリック](https://github.com/ronge-0716/Rbot-js/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%AA%E3%82%B9%E3%83%88)
+[commands](https://github.com/ronge-0716/Rbot-js/wiki/commands)
 
 ## その他機能
 #### グローバルチャット
